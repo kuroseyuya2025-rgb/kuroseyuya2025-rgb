@@ -346,7 +346,7 @@ But every project represents **progress**.
 
 I'm currently learning, experimenting, and building my way toward a career in **Data Analytics then Data Science and Information Technology**.
 
-Thanks for visiting my GitHub. 🚀
+
 
 ---
 
@@ -494,5 +494,5 @@ My goal is to transform what I learn into practical projects, meaningful experim
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 ---
-
+Thanks for visiting my GitHub. 🚀
 **Currently learning. Currently building. Always improving.**
